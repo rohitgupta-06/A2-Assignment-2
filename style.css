@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+body{
+    background-color: black;
+    color: white;
+    padding: 35px;
+}
+
+.heading{
+    display: flex;
+    flex-direction: column;    
+    align-items: center;
+    gap: 15px;
+} 
+
+.heading h1{
+    font-size: 80px;
+    font-weight: 900;
+}
+
+.heading img{
+    width: 300px;
+}
+
+.card-section{
+    gap: 10px;
+    padding : 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-section .cards{
+    width: 25%;
+    margin: 10px;
+    background-color: #191411;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: center;
+    cursor:pointer;
+
+    transition: all 0.3s ease;
+}
+
+.card-section .cards:hover{
+    border-color: #ff8800;
+    box-shadow: 0 5px 50px rgba(255, 136, 0, 0.3);
+}
+
+.card-section .cards .drink-img img{
+    padding: 20px 0;
+    display: flex;
+    width: auto;
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-section .cards .drink-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 3px;
+}
+
+.card-section .cards .drink-details .drink-name h4{
+    font-weight: 900;
+}
+
+.card-section .cards .drink-details .drink-type{
+    font-size: 13px;
+    color: gray;
+}
+
+.card-section .cards .drink-details span{
+    margin: 4px 0;
+    background-color:#B85807 ;
+    width: 40px;
+    height: 2px;
+    border-radius: 25px;
+}
+
+.card-section .cards .drink-details .price{
+    color: #B85807;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-section .cards{
+    position: relative;
+}
+
+.card-section .cards .higlight{
+    position: absolute;
+    background-color: #191411;
+    color: #B85807;
+    padding: 5px 10px;
+    border: solid #B85807 1.5px;
+    border-radius: 25px;
+    top: 10px;
+    left: 15px;
+}
+
+.speacial-dish{
+    margin: 10px;
+    padding: 20px 10px;
+    border: 2px solid;
+    border-color: #B85807;
+    display:flex;
+    align-items: self-start;
+    justify-content: flex-start;
+    background-color: #191411;
+    border-radius: 25px
+}
+
+.speacial-dish .left-section{
+    width: 40%;
+    height: 100%;
+}
+
+.speacial-dish .left-section img{
+    padding: 20px;
+    width: 90%;
+    height: 100%;
+}
+
+.speacial-dish .right-section{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    height: 100%;
+    gap: 15px;
+}
+
+.speacial-dish .right-section .speciality h4{
+    color: #B85807;
+    font-size: 22px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.speacial-dish .right-section .food-name h3{
+    font-size: 50px;
+}
+
+.speacial-dish .right-section .food-discription{
+    width: 650px;
+    color: gray;
+    font-size: 20px;
+}
+
+.speacial-dish .right-section .food-discription .second{
+    margin: 15px 0;    
+}
+
+.speacial-dish .right-section .btn{
+    display: flex;
+    padding: 5px 15px;
+    border-radius: 25px;
+    border: #B85807 2px solid;
+    background-color: #191411;
+    color: #B85807;
+    cursor: pointer
+}
+
+.speacial-dish button {
+    transition: all 0.3s ease;
+}
+
+.speacial-dish button:hover {
+    background: #ff8800;
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(255, 136, 0, 0.3);
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 0;
+    margin-top: 25px;
+
+    border-top: 1px solid #B85807;
+
+    color: #999;
+}
+
+.copyright p {
+    font-size: 15px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #aaa;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.footer-links span {
+    color: #B85807;
+}
+
+.footer-links a:hover {
+    color: #ff8800;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-links p {
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #B85807;
+
+    border: 1px solid #B85807;
+    border-radius: 50%;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #B85807;
+    color: black;
+    transform: translateY(-3px);
+}
